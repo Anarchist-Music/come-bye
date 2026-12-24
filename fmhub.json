@@ -5,5 +5,6 @@
   "kinds": ["synth", "groove"],
   "image": "docs/card.png",
   "color": "#1C7F8C",
-  "sounds": "own"
+  "sounds": "own",
+  "video": "https://raw.githubusercontent.com/Anarchist-Music/come-bye/main/docs/come-bye-60s.mp4"
 }

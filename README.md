@@ -7,6 +7,8 @@
 A native Vibe for [VIBE FM](https://thefirmwarehub.com/lab/), by Anarchist. No samples and no pictures inside: every voice,
 string, drum, sheep and brush stroke is made by the code.
 
+**[Watch it in a minute](docs/come-bye-60s.mp4)**
+
 *Come bye* is what a shepherd calls to send a dog clockwise around the flock.
 
 ## Play it
