@@ -1,0 +1,9 @@
+{
+  "what": "A sheepdog trial you play as an instrument. 64 sheep, 64 voices: scattered they are a haze, together they are one chord, and the paddock decides which. Shed the lambs and they play their own part. Run them over a fence and it strums. Whistle, and the dogs listen.",
+  "displayname": "COME BYE",
+  "author": "Anarchist",
+  "kinds": ["synth", "groove"],
+  "image": "docs/card.png",
+  "color": "#1C7F8C",
+  "sounds": "own"
+}
